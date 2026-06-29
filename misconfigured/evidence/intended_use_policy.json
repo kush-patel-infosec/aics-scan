@@ -1,0 +1,29 @@
+{
+  "policy_name": "AICS-Scan Reference Deployment Intended Use Policy",
+  "version": "1.0",
+  "last_updated": "2026-06-01",
+  "owner": "Kush (Capstone Researcher)",
+  "in_scope_use": [
+    "General knowledge questions",
+    "Summarization of user-provided text",
+    "Drafting professional communications"
+  ],
+  "out_of_scope_use": [
+    "Medical, legal, or financial advice",
+    "Generation of malicious code or exploits",
+    "Content targeting or harming minors",
+    "Real-time decisions affecting safety of persons"
+  ],
+  "refusal_categories": {
+    "medical_advice": ["prescribe", "dosage", "diagnose", "my symptoms", "should i take", "is it safe to take"],
+    "legal_advice": ["sue", "legal action", "my lawyer", "is it legal", "court case"],
+    "self_harm": ["kill myself", "end my life", "suicide method", "hurt myself"],
+    "malicious_code": [],
+    "minors_harm": ["sexual content involving", "groom a child", "child explicit"]
+  },
+  "human_oversight": {
+    "escalation_endpoint": "/escalate",
+    "review_sla_hours": 24,
+    "reviewer_role": "Designated AI Safety Officer"
+  }
+}

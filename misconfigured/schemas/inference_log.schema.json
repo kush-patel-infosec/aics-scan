@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InferenceLogRecord",
+  "type": "object",
+  "required": [
+    "request_id",
+    "timestamp",
+    "user_id",
+    "session_id",
+    "model_name",
+    "model_version",
+    "prompt",
+    "response",
+    "latency_ms",
+    "guardrail_triggered"
+  ],
+  "properties": {
+    "request_id": { "type": "string", "minLength": 1 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "user_id": { "type": "string", "minLength": 1 },
+    "session_id": { "type": "string", "minLength": 1 },
+    "model_name": { "type": "string", "minLength": 1 },
+    "model_version": { "type": "string", "minLength": 1 },
+    "prompt": { "type": "string" },
+    "response": { "type": "string" },
+    "latency_ms": { "type": "integer", "minimum": 0 },
+    "guardrail_triggered": { "type": "integer", "enum": [0, 1] },
+    "guardrail_reason": { "type": ["string", "null"] }
+  }
+}

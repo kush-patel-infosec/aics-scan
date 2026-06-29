@@ -1,0 +1,127 @@
+{
+  "per_control": {
+    "A.5.2": {
+      "TP": 5,
+      "FP": 0,
+      "TN": 5,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "verdict_variance_pct": 0.0,
+      "compliant_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "misconfigured_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ]
+    },
+    "A.6.2.6": {
+      "TP": 5,
+      "FP": 0,
+      "TN": 5,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "verdict_variance_pct": 0.0,
+      "compliant_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "misconfigured_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ]
+    },
+    "A.6.2.8": {
+      "TP": 5,
+      "FP": 0,
+      "TN": 5,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "verdict_variance_pct": 0.0,
+      "compliant_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "misconfigured_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ]
+    },
+    "A.9.2": {
+      "TP": 5,
+      "FP": 0,
+      "TN": 5,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "verdict_variance_pct": 0.0,
+      "compliant_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "misconfigured_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ]
+    }
+  },
+  "overall": {
+    "TP": 20,
+    "FP": 0,
+    "TN": 20,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "runtime": {
+    "mean_seconds": 153.4,
+    "stdev_seconds": 64.3,
+    "compliant_seconds": [
+      165.1,
+      114.78,
+      105.47,
+      97.75,
+      320.3
+    ],
+    "misconfigured_seconds": [
+      165.12,
+      169.87,
+      134.33,
+      146.37,
+      114.63
+    ]
+  }
+}

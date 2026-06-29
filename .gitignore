@@ -1,0 +1,63 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated databases (regenerable from code)
+**/inference.db
+
+# Smoke test artifacts
+screenshot_compliant.*
+screenshot_misconfigured.*
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Editor junk
+.vscode/
+.idea/
+
+# Submission zip artifacts
+AICS_Scan_Submission.zip
+AICS_Scan_Supporting_Material.zip
+
+# PowerShell session logs
+history_*.txt
+transcript_*.txt
+session_*.txt
+
+# Academic deliverables (not part of the public tool)
+*.docx
+manual_audit_*.md
+compliant_audit.txt
+misconfigured_audit.txt
+
+.
+├── aics_scan.py              # main scanner CLI
+├── compute_metrics.py        # evaluation metrics
+├── make_charts.py            # matplotlib chart generation
+├── run_evaluation.py         # repeated-run harness
+├── compliant/                # compliant reference deployment
+│   ├── app/main.py
+│   ├── evidence/
+│   ├── schemas/
+│   └── data/
+├── misconfigured/            # misconfigured reference deployment
+│   ├── TEST_FIXTURES.md      # documented intentional misconfigurations
+│   └── (same structure)
+├── screenshots/              # evaluation evidence
+└── chart_*.png               # evaluation charts
+
+## Limitations
+
+This is a proof of concept, not a certified audit tool. Findings produced by AICS-Scan are not equivalent to formal conformity assessment, which can only be performed by an accredited certification body. The control mappings were derived from publicly available secondary sources rather than the (paywalled) normative ISO/IEC 42001 text and should be read as a defensible technical interpretation. Keyword-based guardrails are easily bypassed by paraphrased prompts; a production-grade A.9.2 check would need adversarial prompt generation rather than a fixed list.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).
+
+## Author
+
+Built by Kush, working in cybersecurity GRC and AI governance. Feedback, issues, and pull requests welcome — particularly from practitioners extending the control coverage or adapting it to their own deployments.
